@@ -1,0 +1,164 @@
+{
+  "date": "2026-02-21",
+  "entries": [
+    {
+      "timestamp": "2026-02-21T19:42:23Z",
+      "correlation_id": "9acc51fd-badd-41e9-8f49-f579f3a67ade",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:42:29Z",
+      "correlation_id": "f7598b19-e6e4-4606-a93a-545cd9bcf58a",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-reminder-generative-ai-workshop-starts-in-1-hour-20260221T194229.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c7b0d7ed778f7f",
+        "subject": "Reminder: Generative AI Workshop starts in 1 hour",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:42:29Z",
+      "correlation_id": "67eadffc-0c68-452a-8167-2cd21eab3690",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-easypaisa-bill-payment-receipt-20260221T194229.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c70409cc552fed",
+        "subject": "Easypaisa Bill Payment Receipt",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:42:29Z",
+      "correlation_id": "f1a4dda9-62a5-487b-8541-140982b28f70",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-urgent-bisma-review-your-personal-headhunter-match-20260221T194229.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c54c2cd18cd733",
+        "subject": "[Urgent] Bisma, review your personal headhunter matches",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:42:30Z",
+      "correlation_id": "e0cf2385-253a-4809-be7c-2a20d881505d",
+      "actor": "action_executor",
+      "action_type": "action_executed",
+      "target": "EMAIL_send_test_manual.md",
+      "result": "success",
+      "parameters": {
+        "details": "type=email_send",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:09Z",
+      "correlation_id": "61d2c005-c23a-497f-8fe5-00dbd41073e2",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], canvas[aria-labe"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:09Z",
+      "correlation_id": "337d99e3-ba93-448f-8d15-bea091af5c18",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:48Z",
+      "correlation_id": "5466de18-702f-4929-9806-f6019a06aeea",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], canvas[aria-labe"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:48Z",
+      "correlation_id": "ebe7aab0-2189-416e-aed8-c9d752b45014",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:49Z",
+      "correlation_id": "2dcb8438-ddbe-4444-99b1-c8f584802c3a",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:50Z",
+      "correlation_id": "86643b0d-c431-48e9-b2cc-25f110834b88",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-21T19:43:50Z",
+      "correlation_id": "7405dfda-490c-4163-b326-d1d936ffd24e",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    }
+  ]
+}
